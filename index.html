@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Tech Dynamics - Robotics & POS</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #0a0a0a;
+            color: #e0e0e0;
+            background-image: 
+                radial-gradient(circle at 20% 20%, rgba(0, 255, 64, 0.15) 0%, transparent 40%),
+                radial-gradient(circle at 80% 80%, rgba(0, 255, 255, 0.15) 0%, transparent 40%);
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 25px;
+        }
+        header {
+            text-align: center;
+            padding: 30px 0;
+            border-bottom: 2px solid #00ff41;
+            margin-bottom: 40px;
+        }
+        .logo {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            border: 3px solid #00ff41;
+            box-shadow: 0 0 25px rgba(0, 255, 64, 0.4);
+        }
+        h1 {
+            font-size: 38px;
+            margin: 15px 0;
+            background: linear-gradient(90deg, #00ff41, #00ffff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            letter-spacing: 1.5px;
+        }
+        .tagline {
+            font-size: 18px;
+            color: #00ffff;
+            font-style: italic;
+            opacity: 0.8;
+        }
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 30px;
+        }
+        .product-card {
+            background: rgba(20, 20, 20, 0.8);
+            border: 1px solid #333;
+            border-radius: 12px;
+            overflow: hidden;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+        }
+        .product-card:hover {
+            transform: translateY(-8px);
+            border-color: #00ff41;
+            box-shadow: 0 0 20px rgba(0, 255, 64, 0.3);
+        }
+        .product-img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-bottom: 2px solid #00ff41;
+        }
+        .product-info {
+            padding: 18px;
+        }
+        h2 {
+            color: #00ff41;
+            font-size: 20px;
+            margin-bottom: 8px;
+        }
+        .price {
+            color: #00ffff;
+            font-size: 24px;
+            font-weight: bold;
+            margin: 10px 0;
+        }
+        p {
+            color: #bbb;
+            font-size: 14px;
+            line-height: 1.5;
+            margin-bottom: 15px;
+        }
+        .btn {
+            display: block;
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 10px;
+            border: none;
+            border-radius: 8px;
+            text-align: center;
+            text-decoration: none;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        .buy-now {
+            background: linear-gradient(90deg, #00ff41, #00cc33);
+            color: #000;
+            box-shadow: 0 4px 0 #009929;
+        }
+        .buy-now:hover {
+            background: linear-gradient(90deg, #00ff41, #00ffaa);
+            transform: translateY(2px);
+            box-shadow: 0 2px 0 #009929;
+        }
+        .contact-section {
+            margin-top: 60px;
+            text-align: center;
+        }
+        .payment-box {
+            background: rgba(20, 20, 20, 0.8);
+            border: 1px solid #00ff41;
+            padding: 25px;
+            border-radius: 12px;
+            display: inline-block;
+            box-shadow: 0 0 25px rgba(0, 255, 64, 0.2);
+        }
+        .qr-img {
+            width: 220px;
+            height: 220px;
+            border: 2px solid #00ff41;
+            border-radius: 8px;
+            display: block;
+            margin: 0 auto 15px;
+        }
+        .email-link {
+            color: #00ffff;
+            font-size: 18px;
+            text-decoration: none;
+            display: block;
+            margin-top: 10px;
+        }
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            color: #555;
+            font-size: 14px;
+            border-top: 1px solid #333;
+            padding-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <img src="https://i.imgur.com/8QZ8X2L.png" alt="Global Tech Logo" class="logo">
+            <h1>GLOBAL TECH DYNAMICS</h1>
+            <p class="tagline">High Precision Components & Reliable POS Solutions</p>
+        </header>
+
+        <div class="product-grid">
+            <!-- Product 1 -->
+            <div class="product-card">
+                <img src="https://i.imgur.com/5aY4Z2j.jpg" alt="Rotary Joint" class="product-img">
+                <div class="product-info">
+                    <h2>Rotary Joint</h2>
+                    <div class="price">$580.00</div>
+                    <p>Complete with driver, torque motor, harmonic reducer, encoder, and brake.</p>
+                    <a href="mailto:17633326617@163.com?subject=Order%3A%20Rotary%20Joint&body=Product%3A%20Rotary%20Joint%0AQuantity%3A%20_%0A%0APlease%20ship%20to%3A%0AName%3A%20_%0AAddress%3A%20_%0ACountry%3A%20_%0APhone%3A%20_" class="btn buy-now">BUY NOW</a>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="product-card">
+                <img src="https://i.imgur.com/5aY4Z2j.jpg" alt="Linear Joint" class="product-img">
+                <div class="product-info">
+                    <h2>Linear Joint</h2>
+                    <div class="price">$750.00</div>
+                    <p>High precision linear motion system with motor and encoder.</p>
+                    <a href="mailto:17633326617@163.com?subject=Order%3A%20Linear%20Joint&body=Product%3A%20Linear%20Joint%0AQuantity%3A%20_%0A%0APlease%20ship%20to%3A%0AName%3A%20_%0AAddress%3A%20_%0ACountry%3A%20_%0APhone%3A%20_" class="btn buy-now">BUY NOW</a>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="product-card">
+                <img src="https://i.imgur.com/5aY4Z2j.jpg" alt="Dexterous Hand" class="product-img">
+                <div class="product-info">
+                    <h2>Dexterous Hand</h2>
+                    <div class="price">$1,200.00</div>
+                    <p>Advanced robotic hand with multiple DOF and tactile sensors.</p>
+                    <a href="mailto:17633326617@163.com?subject=Order%3A%20Dexterous%20Hand&body=Product%3A%20Dexterous%20Hand%0AQuantity%3A%20_%0A%0APlease%20ship%20to%3A%0AName%3A%20_%0AAddress%3A%20_%0ACountry%3A%20_%0APhone%3A%20_" class="btn buy-now">BUY NOW</a>
+                </div>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="product-card">
+                <img src="https://i.imgur.com/5aY4Z2j.jpg" alt="Main Control Chip" class="product-img">
+                <div class="product-info">
+                    <h2>Main Control Chip</h2>
+                    <div class="price">$450.00</div>
+                    <p>High-performance processing unit for humanoid robot control.</p>
+                    <a href="mailto:17633326617@163.com?subject=Order%3A%20Main%20Control%20Chip&body=Product%3A%20Main%20Control%20Chip%0AQuantity%3A%20_%0A%0APlease%20ship%20to%3A%0AName%3A%20_%0AAddress%3A%20_%0ACountry%3A%20_%0APhone%3A%20_" class="btn buy-now">BUY NOW</a>
+                </div>
+            </div>
+
+            <!-- Product 5 -->
+            <div class="product-card">
+                <img src="https://i.imgur.com/5aY4Z2j.jpg" alt="Perception System" class="product-img">
+                <div class="product-info">
+                    <h2>Perception System</h2>
+                    <div class="price">$1,500.00</div>
+                    <p>Camera, IMU, and sensor fusion module for environment awareness.</p>
+                    <a href="mailto:17633326617@163.com?subject=Order%3A%20Perception%20System&body=Product%3A%20Perception%20System%0AQuantity%3A%20_%0A%0APlease%20ship%20to%3A%0AName%3A%20_%0AAddress%3A%20_%0ACountry%3A%20_%0APhone%3A%20_" class="btn buy-now">BUY NOW</a>
+                </div>
+            </div>
+
+            <!-- Product 6 -->
+            <div class="product-card">
+                <img src="https://i.imgur.com/5aY4Z2j.jpg" alt="Battery Module" class="product-img">
+                <div class="product-info">
+                    <h2>Battery Module</h2>
+                    <div class="price">$420.00</div>
+                    <p>High-capacity, long-lasting power supply for mobile robots.</p>
+                    <a href="mailto:17633326617@163.com?subject=Order%3A%20Battery%20Module&body=Product%3A%20Battery%20Module%0AQuantity%3A%20_%0A%0APlease%20ship%20to%3A%0AName%3A%20_%0AAddress%3A%20_%0ACountry%3A%20_%0APhone%3A%20_" class="btn buy-now">BUY NOW</a>
+                </div>
+            </div>
+
+            <!-- Product 7 -->
+            <div class="product-card">
+                <img src="https://i.imgur.com/5aY4Z2j.jpg" alt="Controller" class="product-img">
+                <div class="product-info">
+                    <h2>Controller</h2>
+                    <div class="price">$1,700.00</div>
+                    <p>Central coordination unit for all robotic movements.</p>
+                    <a href="mailto:17633326617@163.com?subject=Order%3A%20Controller&body=Product%3A%20Controller%0AQuantity%3A%20_%0A%0APlease%20ship%20to%3A%0AName%3A%20_%0AAddress%3A%20_%0ACountry%3A%20_%0APhone%3A%20_" class="btn buy-now">BUY NOW</a>
+                </div>
+            </div>
+
+            <!-- Product 8 -->
+            <div class="product-card">
+                <img src="https://i.imgur.com/9T7X8QH.jpg" alt="POS Printer" class="product-img">
+                <div class="product-info">
+                    <h2>Thermal POS Printer</h2>
+                    <div class="price">$50.00</div>
+                    <p>Fast 58mm receipt printer with USB/Serial/Ethernet/WiFi.</p>
+                    <a href="mailto:17633326617@163.com?subject=Order%3A%20POS%20Printer&body=Product%3A%20POS%20Printer%0AQuantity%3A%20_%0A%0APlease%20ship%20to%3A%0AName%3A%20_%0AAddress%3A%20_%0ACountry%3A%20_%0APhone%3A%20_" class="btn buy-now">BUY NOW</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="contact-section">
+            <div class="payment-box">
+                <h2 style="color:#00ff41; margin-bottom:15px;">PAYMENT & CONTACT</h2>
+                <img src="https://raw.githubusercontent.com/globaltechdynamics/globaltechdynamics/main/wechat-pay-qr.png" alt="WeChat Pay QR Code" class="qr-img">
+                <p style="margin-bottom:10px;">Scan to pay via WeChat or email us to order</p>
+                <a href="mailto:17633326617@163.com" class="email-link">17633326617@163.com</a>
+            </div>
+        </div>
+
+        <footer>
+            © 2025 Global Tech Dynamics. All Rights Reserved.
+        </footer>
+    </div>
+
+</body>
+</html>
+
